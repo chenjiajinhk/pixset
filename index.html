@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>幀彩片場 PixSet｜香港社區 AI 影像・舊照修復・證件相・家族記憶館</title>
+  <meta name="description" content="手機 AI 唔似自己？幀彩片場 PixSet 採用 1200 萬工業級三機位實拍與蝴蝶柔光採集，提供家族記憶傳家相冊、泛黃舊照修復、AI 寫真繪本、專業證件相及彩色墨水屏藝術相框。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 頂部導航列 -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="幀彩片場 PixSet 首頁">
+        <svg class="brand-icon" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M18 8L22 3H42L46 8H56C59.3137 8 62 10.6863 62 14V38C62 41.3137 59.3137 44 56 44H8C4.68629 44 2 41.3137 2 38V14C2 10.6863 4.68629 8 8 8H18Z" fill="#F25C3B"/>
+          <circle cx="32" cy="26" r="13" fill="#FFFFFF"/>
+          <text x="32" y="30.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" fill="#F25C3B" letter-spacing="-0.5">PS</text>
+          <circle cx="52" cy="15" r="2.2" fill="#FFFFFF"/>
+        </svg>
+        <div class="brand-wordmark">
+          <span class="brand-cn">幀彩片場</span>
+          <span class="brand-en">PixSet</span>
+        </div>
+      </a>
+
+      <nav id="navMenu" class="nav-menu" aria-label="主導航">
+        <a href="#products" class="nav-link">產品介紹</a>
+        <a href="#pricing" class="nav-link">透明價目表</a>
+        <a href="#booking" class="nav-link">網上預約</a>
+        <a href="franchise.html" class="nav-link">加盟合作</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="franchise.html" class="btn btn-outline-coral btn-sm">了解加盟</a>
+        <a href="#booking" class="btn btn-primary btn-sm">立即預約</a>
+        <button id="navToggle" class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 首屏 -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">香港社區影像新體驗 · 光學實拍 × 家族記憶</div>
+        <h1>
+          手機 AI 唔似自己？<br />
+          來幀彩片場，<span class="highlight">還原 95% 似足本人</span>
+        </h1>
+        <p class="hero-lead">
+          手機前置廣角鏡頭會令面型變形、娛樂 App 濾鏡更易失真。我們在社區門市配置 1200 萬像素工業級定焦鏡頭、蝴蝶柔光箱與專業平板掃描儀，把你最真實的五官與長輩泛黃相簿，化為可觸摸、可傳家的實體相冊與藝術相框。
+        </p>
+        <div class="hero-cta">
+          <a href="#booking" class="btn btn-primary">預約到店體驗 / 免費修舊照</a>
+          <a href="#pricing" class="btn btn-secondary">查看透明價目表</a>
+        </div>
+        <div class="hero-badges">
+          <div class="hero-badge-item"><span class="hero-badge-dot"></span><span>16mm 工業實拍・不捏假臉</span></div>
+          <div class="hero-badge-item"><span class="hero-badge-dot"></span><span>香港私隱存儲・支援一鍵刪除</span></div>
+          <div class="hero-badge-item"><span class="hero-badge-dot"></span><span>店內 24H 掃碼自助取件櫃</span></div>
+          <div class="hero-badge-item"><span class="hero-badge-dot"></span><span>八達通 / FPS / PayMe / 信用卡</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-frame">
+          <img src="assets/storefront.jpg" alt="幀彩片場 PixSet 香港社區門市外觀與內部陳設" />
+          <div class="visual-caption">
+            <strong>幀彩片場 PixSet 香港社區體驗館</strong>
+            <span>AI 影像 · 舊照修復 · 證件相 · 定制相冊</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. 產品介紹 -->
+  <section id="products" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>四大核心產品與服務</h2>
+        <p>從一張免費修復的舊照開始，到一套代代相傳的家族記憶相冊，全程無 App 門檻、明碼實價。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="產品分類篩選">
+        <button class="filter-pill active" type="button" data-filter="all">全部服務</button>
+        <button class="filter-pill" type="button" data-filter="memory">家族記憶與修復</button>
+        <button class="filter-pill" type="button" data-filter="ai">AI 寫真與繪本</button>
+        <button class="filter-pill" type="button" data-filter="id">證件相與職場</button>
+        <button class="filter-pill" type="button" data-filter="hardware">墨水屏與外派</button>
+      </div>
+
+      <div class="product-grid">
+        <!-- 主打：家族記憶傳家相冊 -->
+        <article class="product-card featured" data-category="memory">
+          <div>
+            <span class="product-tag">皇牌主打 · 移民及長者家庭首選</span>
+            <h3>家族記憶傳家相冊</h3>
+            <div class="product-price">HK$ 880 <span>/ 套起</span></div>
+            <p class="product-desc">手機 AI 永遠做不到的線下護城河：把家中幾十張泛黃老相簿一次過搶救成書，亦可為海外子女與香港父母合成「跨時空全家福」。</p>
+            <ul class="feature-list">
+              <li>平板高精度掃描及保守修復 20–40 張舊照</li>
+              <li>專業設計師按年份排版並配家族故事文字</li>
+              <li>可選錄入長輩粵語原聲（NFC 黑卡/二維碼）</li>
+              <li>含 2 次免費初稿修改，支援加印直郵英/加/澳</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-primary" data-book-service="家族記憶傳家相冊（HK$880）">預約諮詢此相冊</button>
+        </article>
+
+        <!-- AI 寫真精裝相冊 / 雙語繪本 -->
+        <article class="product-card" data-category="ai">
+          <div>
+            <span class="product-tag">高頻熱賣 · 當場帶走黑卡</span>
+            <h3>AI 主題相冊 / 中英雙語繪本</h3>
+            <div class="product-price">HK$ 438 <span>/ 套（HK$398–498）</span></div>
+            <p class="product-desc">實拍真臉錨定＋AI 換裝換景與物理重打光，保留真實神態與歲月紋理，亦可把小朋友或寵物變成 24 頁雙語繪本主角。</p>
+            <ul class="feature-list">
+              <li>16mm 實拍真臉鎖定，絕非「膠感網紅臉」</li>
+              <li>精裝印刷相冊或 24 頁中英雙語兒童繪本</li>
+              <li>當場即印 6 吋相片卡 ＋ 個人私隱 NFC 黑卡</li>
+              <li>含 6 張精選圖 ＋ 1 次免費換造型重抽</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline-coral" data-book-service="AI 主題相冊 / 雙語繪本（HK$438）">預約體驗此套餐</button>
+        </article>
+
+        <!-- 泛黃舊照免費修復 -->
+        <article class="product-card" data-category="memory">
+          <div>
+            <span class="product-tag">街坊破冰禮遇 · 零強制消費</span>
+            <h3>泛黃老照片免費修復體驗</h3>
+            <div class="product-price">HK$ 0 <span>/ 每位街坊限 1 張</span></div>
+            <p class="product-desc">帶一張屋企最珍貴的舊相來店，我們免費幫您高清去折痕、恢復清晰原貌；全程無需下載任何 App。</p>
+            <ul class="feature-list">
+              <li>默認採用保守高清修復，100% 忠於先人容貌</li>
+              <li>現場屏幕並排對比原圖與修復版電子檔</li>
+              <li>動態微笑效果僅按客人主動要求及授權製作</li>
+              <li>完全免費帶走電子檔，絕不強迫購買</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline-coral" data-book-service="泛黃老照片免費修復（HK$0）">預約免費修舊照</button>
+        </article>
+
+        <!-- 彩色墨水屏 AI 藝術相框 -->
+        <article class="product-card" data-category="hardware">
+          <div>
+            <span class="product-tag">無藍光護眼 · 遠程孝心訂閱</span>
+            <h3>彩色墨水屏 AI 藝術相框</h3>
+            <div class="product-price">HK$ 1,580 <span>/ 套（含 1 年雲端換畫）</span></div>
+            <p class="product-desc">外觀如真實油畫般溫潤不反光，專配油畫、水彩與水墨風格；海外或上班子女手機按一下，父母客廳相框自動無聲換畫。</p>
+            <ul class="feature-list">
+              <li>無藍光類紙張質感，長者客廳日夜觀看護眼</li>
+              <li>長者完全免學 App、免操作，自動接收新相</li>
+              <li>內含 1 年節日及遠程換畫訂閱服務</li>
+              <li>支援加配 HK$150 由倉庫直郵海外子女府上</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline-coral" data-book-service="彩色墨水屏藝術相框（HK$1,580）">預約到店看樣機</button>
+        </article>
+
+        <!-- 專業證件相 / 職場照 -->
+        <article class="product-card" data-category="id">
+          <div>
+            <span class="product-tag">剛需即取 · 約 10 分鐘完成</span>
+            <h3>專業證件相 / 面試及職場形象照</h3>
+            <div class="product-price">HK$ 108 <span>/ 套</span></div>
+            <p class="product-desc">涵蓋香港特區護照、各國簽證相、K1/小一面試相、長者樂悠咭及中環 LinkedIn 職場形象照，僅作自然光影微調。</p>
+            <ul class="feature-list">
+              <li>蝴蝶柔光＋下巴反光板，告別暗沉硬閃光</li>
+              <li>嚴守證件規格，絕不胡亂磨皮改變五官</li>
+              <li>即場帶走實體剪裁相片 ＋ 高清電子原檔</li>
+              <li>順手多拍 30 秒即可預覽 AI 造型效果</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline-coral" data-book-service="專業證件相 / 職場照（HK$108）">預約拍證件相</button>
+        </article>
+
+        <!-- 週末移動片場外派 -->
+        <article class="product-card" data-category="hardware">
+          <div>
+            <span class="product-tag">壽宴 / 屋苑晚會 / 婚宴專用</span>
+            <h3>移動 AI 片場外派服務</h3>
+            <div class="product-price">HK$ 6,800 <span>/ 場起</span></div>
+            <p class="product-desc">攜帶一體式便攜採集設備樹直接走進香港酒樓壽宴、屋苑節慶晚會或百日宴，現場為賓客即拍即印專屬紀念相卡與冰箱貼。</p>
+            <ul class="feature-list">
+              <li>配備百份級現場熱升華即印相卡 / 冰箱貼</li>
+              <li>長者大壽、跨代團圓照現場一拍成畫</li>
+              <li>可定制新人或壽星專屬相框邊框與標誌</li>
+              <li>專人到場架設及引導，主辦方零操心</li>
+            </ul>
+          </div>
+          <button type="button" class="btn btn-outline-coral" data-book-service="移動 AI 片場外派（HK$6,800 起）">預約外派檔期諮詢</button>
+        </article>
+      </div>
+
+      <!-- 工業級硬件與私隱說明 -->
+      <div class="tech-split">
+        <div class="tech-img-wrap">
+          <img src="assets/equipment_tree.jpg" alt="幀彩片場一體式三機位鋁型材設備樹與 60cm 蝴蝶柔光箱" />
+        </div>
+        <div class="tech-body">
+          <h3>點解一定要行入門市採集？</h3>
+          <p>一張唔似自己的 AI 相，浪費時間亦浪費感情。幀彩片場用工業級光學標準與嚴格私隱設計，解決家庭用戶的兩大痛點：</p>
+          <div class="tech-points">
+            <div class="tech-point">
+              <strong>三機位同步等距實拍 × 60cm 蝴蝶柔光箱</strong>
+              <span>左、中、右三台 1200 萬像素工業相機配合 16mm 低畸變定焦鏡頭與下巴白色反光板，消除廣角變形與眼袋陰影，人像原片先做到 95% 真實還原。</span>
+            </div>
+            <div class="tech-point">
+              <strong>實拍真臉錨定，唔做「撞樣網紅臉」</strong>
+              <span>鎖定客人真實骨相、皺紋與神態，只作服飾、光影與背景合成；成品更經由大灣區粵語質檢員人工覆核，確保手指、眼鏡及宗教頭巾（Hijab）零穿幫。</span>
+            </div>
+            <div class="tech-point">
+              <strong>香港本地合規私隱存儲 ＋ 一鍵永久刪除</strong>
+              <span>人像原片與模型加密存放於香港雲端節點；客人可隨時經個人黑卡或二維碼頁面一鍵徹底銷毀個人模型。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 透明價目表 -->
+  <section id="pricing" class="section section-soft">
+    <div class="container">
+      <div class="section-head">
+        <h2>透明價目表（明碼實價・無隱藏收費）</h2>
+        <p>進店前即可睇清全部價格，滿意才確認印制；長者及家庭顧客更享冷靜期與重做保障。</p>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-banner">
+          <h3>幀彩片場 PixSet｜香港門市標準價目表（HKD）</h3>
+          <span>支援八達通 · 轉數快 FPS · PayMe · Visa / Mastercard · 現金</span>
+        </div>
+        <div class="table-wrap">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>服務項目</th>
+                <th>包含內容與交付標準</th>
+                <th>預計取件時間</th>
+                <th>標準收費</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>泛黃老照片免費修復</strong><br><span style="color:#5a636e;font-size:0.84rem;">每位街坊限享 1 張</span></td>
+                <td>平板高清掃描、去折痕與保守修復、對比預覽及電子原檔（不強銷）</td>
+                <td>約 10 分鐘（即場取電子檔）</td>
+                <td class="price-amount">免費 HK$ 0</td>
+              </tr>
+              <tr>
+                <td><strong>專業證件相 / 職場形象照</strong></td>
+                <td>護照 / 簽證 / 面試相 / 樂悠咭 / LinkedIn 照，自然光影微調、即場裁切實體相 + 電子檔</td>
+                <td>約 10 分鐘（即場取）</td>
+                <td class="price-amount">HK$ 108</td>
+              </tr>
+              <tr>
+                <td><strong>AI 主題相冊 / 中英雙語繪本</strong></td>
+                <td>16mm 三機位實拍、6 張精選風格圖 + 1 次免費重抽、精裝相冊或 24 頁繪本 + 即印小卡 + 黑卡</td>
+                <td>小樣即場取；相冊 3–4 日自助取</td>
+                <td class="price-amount">HK$ 438<br><span style="font-size:0.78rem;color:#5a636e;font-weight:600;">(套餐 HK$398–498)</span></td>
+              </tr>
+              <tr class="row-highlight">
+                <td><strong>家族記憶傳家相冊（皇牌）</strong></td>
+                <td>20–40 張老相簿掃描修復 + 年代故事排版 + 跨代全家福 + 可選粵語原聲 NFC 卡，含 2 次初稿修改</td>
+                <td>5–7 日看初稿；確認後 3–4 日取書</td>
+                <td class="price-amount">HK$ 880</td>
+              </tr>
+              <tr>
+                <td><strong>彩色墨水屏 AI 藝術相框</strong></td>
+                <td>無藍光藝術相框硬件（按單從倉庫配發）+ 1 年雲端遠程換畫與節日自動推送訂閱</td>
+                <td>下單後 3–5 日到店自取或直郵</td>
+                <td class="price-amount">HK$ 1,580</td>
+              </tr>
+              <tr>
+                <td><strong>移動 AI 片場外派服務</strong></td>
+                <td>壽宴 / 屋苑晚會 / 婚宴現場架設設備樹，含 100 份現場即印紀念卡或定制冰箱貼</td>
+                <td>活動現場即時印制交付</td>
+                <td class="price-amount">HK$ 6,800 起</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="addon-bar">
+          <div class="addon-item">加抽新造型 / 風格：<strong>+HK$ 50 / 次</strong></div>
+          <div class="addon-item">加購定制文創（NFC 冰箱貼 / 利是封等）：<strong>HK$ 60 起</strong></div>
+          <div class="addon-item">WhatsApp 節日拜年圖包年卡：<strong>HK$ 199 / 年</strong></div>
+          <div class="addon-item">全球直郵（英 / 加 / 澳 / 菲）：<strong>+HK$ 150 / 單</strong></div>
+        </div>
+      </div>
+
+      <div class="guarantee-grid">
+        <div class="guarantee-box">
+          <strong>不滿意退款保障</strong>
+          <p>AI 圖片於送交印刷前若不滿意，可免費重新生成 1 次；仍不滿意可全額退款，即場已打印小樣亦不收費。</p>
+        </div>
+        <div class="guarantee-box">
+          <strong>65 歲以上長者 24 小時冷靜期</strong>
+          <p>長者客群選購 HK$800 以上傳家相冊或墨水屏訂單，享有 24 小時考慮期，期間與家人商量後欲取消可全額退還訂金。</p>
+        </div>
+        <div class="guarantee-box">
+          <strong>取件極簡免排隊</strong>
+          <p>精裝相冊成品 3–4 日運抵門市後會發 WhatsApp 通知，客人憑二維碼於門市「自助取件櫃」掃碼即取，無需排隊。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 網上預約（介面展示） -->
+  <section id="booking" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>網上預約到店體驗</h2>
+        <p>預留專屬採集時段，到店 15 分鐘完成實拍及睇片，免去現場輪候時間。</p>
+      </div>
+
+      <div class="booking-grid">
+        <div class="info-panel">
+          <h3>示範籌備店資訊</h3>
+          <ul class="store-meta">
+            <li><strong>籌備選址：</strong><span>沙田 / 大圍 / 黃埔社區商場（首店籌備中）</span></li>
+            <li><strong>營業時間：</strong><span>星期一至日 10:00 – 20:00</span></li>
+            <li><strong>自助取件：</strong><span>店內設「自助取件櫃」，掃碼即領成品相冊</span></li>
+            <li><strong>付款方式：</strong><span>八達通、FPS 轉數快、PayMe、信用卡、現金</span></li>
+          </ul>
+
+          <div class="steps-mini">
+            <div class="step-row">
+              <span class="step-num">1</span>
+              <div><strong>到店 3 分鐘多角度採集 / 掃描舊照</strong><span>專業定焦與柔和平光，長者坐定輕鬆完成，無須自備化妝。</span></div>
+            </div>
+            <div class="step-row">
+              <span class="step-num">2</span>
+              <div><strong>開放式睇片區預覽 ＋ 當場帶走小樣</strong><span>滿意後下單印制相冊，當場拎走 1 張即印相片及個人 NFC 黑卡。</span></div>
+            </div>
+            <div class="step-row">
+              <span class="step-num">3</span>
+              <div><strong>3–4 日後回店掃碼自助取件</strong><span>亦可選加 HK$150 由倉庫直接快遞寄予英國、加拿大或澳洲子女。</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <div class="form-header">
+            <h3>填寫預約資料</h3>
+            <span class="demo-chip">介面展示版 · 不會上傳個人資料</span>
+          </div>
+          <form id="bookingForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="bookBranch">預約門市</label>
+                <select id="bookBranch" class="form-control">
+                  <option value="沙田 / 大圍示範籌備店">沙田 / 大圍示範籌備店</option>
+                  <option value="黃埔 / 紅磡籌備點">黃埔 / 紅磡籌備點</option>
+                  <option value="將軍澳籌備點">將軍澳籌備點</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="bookService">預約服務項目</label>
+                <select id="bookService" class="form-control">
+                  <option value="家族記憶傳家相冊（HK$880）">家族記憶傳家相冊（HK$880）</option>
+                  <option value="AI 主題相冊 / 雙語繪本（HK$438）">AI 主題相冊 / 雙語繪本（HK$438）</option>
+                  <option value="泛黃老照片免費修復（HK$0）">泛黃老照片免費修復（HK$0）</option>
+                  <option value="專業證件相 / 職場照（HK$108）">專業證件相 / 職場照（HK$108）</option>
+                  <option value="彩色墨水屏藝術相框（HK$1,580）">彩色墨水屏藝術相框（HK$1,580）</option>
+                  <option value="移動 AI 片場外派（HK$6,800 起）">移動 AI 片場外派（HK$6,800 起）</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="bookDate">期望日期</label>
+                <input id="bookDate" type="date" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="bookCount">到店人數</label>
+                <select id="bookCount" class="form-control">
+                  <option value="1 位（個人採集 / 修復）">1 位（個人採集 / 修復）</option>
+                  <option value="2 位（夫妻 / 親子分開採集）">2 位（夫妻 / 親子分開採集）</option>
+                  <option value="3–4 位（家庭同行）">3–4 位（家庭同行）</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label>選擇時段</label>
+                <input id="bookSlot" type="hidden" value="14:00" />
+                <div class="slot-grid">
+                  <button type="button" class="slot-pill" data-slot="10:30">10:30 早茶後</button>
+                  <button type="button" class="slot-pill" data-slot="11:30">11:30 上午</button>
+                  <button type="button" class="slot-pill selected" data-slot="14:00">14:00 午後</button>
+                  <button type="button" class="slot-pill" data-slot="15:30">15:30 放學檔</button>
+                  <button type="button" class="slot-pill" data-slot="17:00">17:00 傍晚</button>
+                  <button type="button" class="slot-pill" data-slot="18:30">18:30 下班檔</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bookName">聯絡人姓名</label>
+                <input id="bookName" type="text" class="form-control" placeholder="例：陳小姐 / 陳生" required />
+              </div>
+              <div class="form-group">
+                <label for="bookPhone">WhatsApp 聯絡電話</label>
+                <input id="bookPhone" type="tel" class="form-control" placeholder="例：9123 4567" required />
+              </div>
+              <div class="form-group full">
+                <label for="bookNote">備註（可選）</label>
+                <textarea id="bookNote" class="form-control" placeholder="例：帶同約 25 張泛黃舊相前來諮詢家族相冊 / 輪椅長者同行等"></textarea>
+              </div>
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">預覽預約確認（展示介面）</button>
+              </div>
+            </div>
+            <p class="form-note">註：目前為純前端介面展示版，點擊送出只會於本機顯示確認摘要，不會實際傳送至任何伺服器。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <svg class="brand-icon" viewBox="0 0 64 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 8L22 3H42L46 8H56C59.3137 8 62 10.6863 62 14V38C62 41.3137 59.3137 44 56 44H8C4.68629 44 2 41.3137 2 38V14C2 10.6863 4.68629 8 8 8H18Z" fill="#F25C3B"/>
+              <circle cx="32" cy="26" r="13" fill="#FFFFFF"/>
+              <text x="32" y="30.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" fill="#F25C3B" letter-spacing="-0.5">PS</text>
+            </svg>
+            <div class="brand-wordmark">
+              <span class="brand-cn">幀彩片場</span>
+              <span class="brand-en">PixSet</span>
+            </div>
+          </div>
+          <p>香港社區光學實拍 × 家族記憶與 AI 影像服務平台。原片存放於香港合規雲端，支援隨時一鍵永久刪除。</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#products">產品介紹</a>
+          <a href="#pricing">透明價目表</a>
+          <a href="#booking">網上預約</a>
+          <a href="franchise.html">加盟合作</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 幀彩片場 PixSet · 香港籌備項目展示網站</span>
+        <span>私隱聲明：原片及模型留存香港雲端，並按《大灣區標準合同》進行合規製作協同</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 展示彈窗 -->
+  <div id="demoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <span class="modal-badge">介面展示確認</span>
+      <h3 id="modalTitle">預約意向已預覽</h3>
+      <div id="modalSummary" class="modal-summary"></div>
+      <p id="modalNote" class="modal-demo-note"></p>
+      <button id="modalCloseBtn" type="button" class="btn btn-primary" style="width:100%;">知道了，返回瀏覽</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
